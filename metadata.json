@@ -1,0 +1,6 @@
+{
+  "name": "Image Compressor – Free Online Image Optimizer",
+  "description": "Compress JPG, PNG, JPEG, and WebP images online for free. Reduce image file size without noticeable quality loss directly in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
